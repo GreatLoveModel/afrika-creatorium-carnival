@@ -1,0 +1,16 @@
+project_id = "akmhbzdcdlslopwpboea"
+
+[functions.creatorium-generate]
+verify_jwt = false
+
+[functions.send-bloom-invite]
+verify_jwt = false
+
+[functions.register-first-admin]
+verify_jwt = false
+
+[functions.admin-manage-users]
+verify_jwt = false
+
+[functions.admin-content]
+verify_jwt = false
