@@ -1,0 +1,235 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Afrika Creatorium Carnival Design System
+   Cinematic • Human-centred • Trustworthy • African Soul */
+
+@layer base {
+  :root {
+    /* Core Colors - Deep Navy & Warm Gold */
+    --background: 30 25% 97%;
+    --foreground: 215 45% 15%;
+
+    --card: 30 20% 98%;
+    --card-foreground: 215 45% 15%;
+
+    --popover: 30 20% 98%;
+    --popover-foreground: 215 45% 15%;
+
+    /* Primary - Deep Navy Blue */
+    --primary: 215 45% 20%;
+    --primary-foreground: 40 35% 95%;
+
+    /* Secondary - Warm Champagne */
+    --secondary: 38 30% 90%;
+    --secondary-foreground: 215 45% 20%;
+
+    /* Accent - Rich Gold */
+    --accent: 38 65% 55%;
+    --accent-foreground: 215 45% 12%;
+
+    /* Muted - Soft Cream */
+    --muted: 30 20% 92%;
+    --muted-foreground: 215 20% 45%;
+
+    /* Destructive */
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 30 20% 88%;
+    --input: 30 20% 88%;
+    --ring: 38 65% 55%;
+
+    --radius: 0.75rem;
+
+    /* Extended Palette - African Soul */
+    --terracotta: 15 55% 50%;
+    --ochre: 35 70% 55%;
+    --savanna: 45 45% 75%;
+    --midnight: 215 55% 12%;
+    --sunset: 25 80% 60%;
+
+    /* Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(215 45% 12% / 0.85), hsl(215 45% 20% / 0.7));
+    --gradient-gold: linear-gradient(135deg, hsl(38 65% 55%), hsl(35 70% 65%));
+    --gradient-warm: linear-gradient(180deg, hsl(30 25% 97%), hsl(38 30% 92%));
+    --gradient-cinematic: linear-gradient(180deg, transparent 0%, hsl(215 45% 12% / 0.95) 100%);
+
+    /* Shadows */
+    --shadow-soft: 0 4px 20px -2px hsl(215 45% 15% / 0.08);
+    --shadow-elevated: 0 12px 40px -8px hsl(215 45% 15% / 0.15);
+    --shadow-gold: 0 8px 32px -4px hsl(38 65% 55% / 0.35);
+
+    /* Sidebar */
+    --sidebar-background: 30 20% 98%;
+    --sidebar-foreground: 215 45% 20%;
+    --sidebar-primary: 215 45% 20%;
+    --sidebar-primary-foreground: 40 35% 95%;
+    --sidebar-accent: 38 30% 92%;
+    --sidebar-accent-foreground: 215 45% 20%;
+    --sidebar-border: 30 20% 88%;
+    --sidebar-ring: 38 65% 55%;
+  }
+
+  .dark {
+    --background: 215 55% 8%;
+    --foreground: 40 35% 95%;
+
+    --card: 215 50% 12%;
+    --card-foreground: 40 35% 95%;
+
+    --popover: 215 50% 12%;
+    --popover-foreground: 40 35% 95%;
+
+    --primary: 38 65% 55%;
+    --primary-foreground: 215 55% 8%;
+
+    --secondary: 215 40% 18%;
+    --secondary-foreground: 40 35% 95%;
+
+    --accent: 38 65% 55%;
+    --accent-foreground: 215 55% 8%;
+
+    --muted: 215 40% 18%;
+    --muted-foreground: 215 20% 60%;
+
+    --destructive: 0 62% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 215 40% 20%;
+    --input: 215 40% 20%;
+    --ring: 38 65% 55%;
+
+    --sidebar-background: 215 55% 10%;
+    --sidebar-foreground: 40 35% 95%;
+    --sidebar-primary: 38 65% 55%;
+    --sidebar-primary-foreground: 215 55% 8%;
+    --sidebar-accent: 215 40% 18%;
+    --sidebar-accent-foreground: 40 35% 95%;
+    --sidebar-border: 215 40% 20%;
+    --sidebar-ring: 38 65% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+@layer components {
+  .font-display {
+    font-family: 'Playfair Display', serif;
+  }
+
+  .font-body {
+    font-family: 'Inter', sans-serif;
+  }
+
+  /* Cinematic Text Effects */
+  .text-hero-title {
+    @apply font-display text-5xl md:text-7xl lg:text-8xl font-medium tracking-tight;
+    text-shadow: 0 4px 30px hsl(215 45% 12% / 0.3);
+  }
+
+  .text-hero-subtitle {
+    @apply font-body text-lg md:text-xl font-light tracking-wide opacity-90;
+  }
+
+  .text-section-title {
+    @apply font-display text-3xl md:text-5xl font-medium;
+  }
+
+  .text-body-large {
+    @apply font-body text-lg leading-relaxed;
+  }
+
+  /* Glass Effect */
+  .glass {
+    @apply backdrop-blur-xl bg-background/70;
+    box-shadow: 0 8px 32px hsl(215 45% 15% / 0.1);
+  }
+
+  .glass-dark {
+    @apply backdrop-blur-xl;
+    background: hsl(215 55% 12% / 0.75);
+  }
+
+  /* Gradient Overlays */
+  .gradient-cinematic {
+    background: var(--gradient-cinematic);
+  }
+
+  .gradient-hero {
+    background: var(--gradient-hero);
+  }
+
+  /* Golden Glow Effect */
+  .glow-gold {
+    box-shadow: var(--shadow-gold);
+  }
+
+  /* Pulse Animation for Connection */
+  .pulse-connection {
+    animation: pulse-glow 2s ease-in-out infinite;
+  }
+
+  @keyframes pulse-glow {
+    0%, 100% {
+      box-shadow: 0 0 20px hsl(38 65% 55% / 0.3);
+    }
+    50% {
+      box-shadow: 0 0 40px hsl(38 65% 55% / 0.6);
+    }
+  }
+
+  /* Carousel transition */
+  .carousel-fade {
+    animation: carousel-crossfade 1.5s ease-in-out;
+  }
+
+  @keyframes carousel-crossfade {
+    0% { opacity: 0; transform: scale(1.05); }
+    100% { opacity: 1; transform: scale(1); }
+  }
+
+  /* Floating animation */
+  .float {
+    animation: float 6s ease-in-out infinite;
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .safe-top {
+    padding-top: env(safe-area-inset-top);
+  }
+
+  .safe-bottom {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+}
